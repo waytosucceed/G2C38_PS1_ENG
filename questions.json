@@ -1,0 +1,241 @@
+{
+  "heading": "G2_Preposition",
+  "topics": [
+    {
+      "heading": "Preposition",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which of the following is a preposition?",
+    "options": [
+      { "text": "Soft" },
+      { "text": "In" },
+      { "text": "Happy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the preposition in this sentence: <br>\"The book is on the table.\"",
+    "options": [
+      { "text": "Book" },
+      { "text": "Table" },
+      { "text": "On" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Which word is a preposition?",
+    "options": [
+      { "text": "Dog" },
+      { "text": "At" },
+      { "text": "Walk" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank:<br> \"She placed the pencil ___ the desk.\"<br><img width='35%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "Under" },
+      { "text": "Of" },
+      { "text": "For" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which of these is a preposition?",
+    "options": [
+      { "text": "Above" },
+      { "text": "Run" },
+      { "text": "Red" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "In the sentence \"The cat is under the chair,\" which word is the preposition?",
+    "options": [
+      { "text": "Cat" },
+      { "text": "Under" },
+      { "text": "Chair" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Fill in the blank: <br>\"We are going ___ the zoo today.\"",
+    "options": [
+      { "text": "On" },
+      { "text": "To" },
+      { "text": "Above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following is a preposition?",
+    "options": [
+      { "text": "Fast" },
+      { "text": "For" },
+      { "text": "Boy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Choose the correct preposition:<br> \"The lamp is ___ the table.\"<br><img width='35%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "Above" },
+      { "text": "Run" },
+      { "text": "In" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of the following is a preposition?",
+    "options": [
+      { "text": "At" },
+      { "text": "Strong" },
+      { "text": "Eat" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Fill in the blank:<br> \"The bird flew ___ the house.\"",
+    "options": [
+      { "text": "For" },
+      { "text": "When" },
+      { "text": "Over" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Which word in this sentence is a preposition?<br> \"They sat on the floor.\"",
+    "options": [
+      { "text": "They" },
+      { "text": "Sat" },
+      { "text": "On" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Which word is a preposition?",
+    "options": [
+      { "text": "For" },
+      { "text": "Sit" },
+      { "text": "Blue" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which word is a preposition?",
+    "options": [
+      { "text": "Sky" },
+      { "text": "Bright" },
+      { "text": "In" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank:<br> \"She hid ___ the blanket.\"",
+    "options": [
+      { "text": "Under" },
+      { "text": "At" },
+      { "text": "Above" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Which of these words is a preposition?",
+    "options": [
+      { "text": "Happy" },
+      { "text": "Above" },
+      { "text": "Dog" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the preposition:<br> \"She put the vase on the table.\"",
+    "options": [
+      { "text": "Put" },
+      { "text": "Vase" },
+      { "text": "On" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank:<br> \"The ball is ___ the box.\"<br><img width='35%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "In" },
+      { "text": "Of" },
+      { "text": "For" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank: <br>\"The flowers are ___ the garden.\"",
+    "options": [
+      { "text": "In" },
+      { "text": "Under" },
+      { "text": "Of" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank:<br> \"She is ___ her friend’s house.\"",
+    "options": [
+      { "text": "At" },
+      { "text": "Walk" },
+      { "text": "Yellow" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What is Canvas?",
+    "options": [
+      { "text": "A type of paper for writing stories" },
+      { "text": "A strong fabric used for painting, tents, or bags" },
+      { "text": "A soft cloth for cleaning tables" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does \"stretch\" mean?",
+    "options": [
+      { "text": "To make something shorter" },
+      { "text": "To make something longer or wider by pulling it" },
+      { "text": "To paint something colourful" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does \"whether\" mean?",
+    "options": [
+      { "text": "A question word used to talk about choices or possibilities" },
+      { "text": "A word that means \"rain\"" },
+      { "text": "A word used to describe the temperature" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
